@@ -1,0 +1,8 @@
+/* Small refinements on top of the Bootstrap theme */
+h1, h2, h3 {
+  text-wrap: balance;
+}
+
+.quarto-title-block .description {
+  color: var(--bs-secondary-color);
+}
