@@ -1,0 +1,17 @@
+---
+title: "About"
+---
+
+<!-- TODO: replace with your own intro -->
+
+BSc Computer Science graduate working at the intersection of experimentation,
+econometrics, and machine learning. This site holds the write-ups for my causal
+data science portfolio; code lives in the
+[GitHub repo](https://github.com/joshua-commits/CausalDataScience).
+
+Each write-up follows the same structure an experiment review does:
+
+1. **The question** — what decision was at stake
+2. **The identifying assumption** — and why it's plausible here
+3. **The estimate** — with honest uncertainty
+4. **The decision** — what I'd tell the product manager

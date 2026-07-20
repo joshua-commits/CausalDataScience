@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Quarto
+/site/_site/
+/site/.quarto/
+/_site/
+/.quarto/
+
+# Local tooling
+.claude/
+
+# Data — commit small extracts only; keep raw dumps out
+projects/*/data/raw/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.env

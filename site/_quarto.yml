@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Causal Data Science"   # TODO: change to your name
+  description: "Experiments, quasi-experiments, and causal ML — a portfolio."
+  navbar:
+    left:
+      - href: index.qmd
+        text: Posts
+      - href: about.qmd
+        text: About
+    right:
+      - icon: github
+        href: https://github.com/joshua-commits/CausalDataScience
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
+    toc: true
+    code-fold: show
+    code-tools: true
+
+execute:
+  freeze: auto

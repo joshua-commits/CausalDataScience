@@ -1,0 +1,14 @@
+---
+title: "Write-ups"
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  fields: [date, title, description, categories, reading-time]
+page-layout: full
+---
+
+Four causal inference projects, each ending in a decision. Posts appear here as
+projects finish: the A/B test, the difference-in-differences study, the uplift
+model, and the Card & Krueger replication.

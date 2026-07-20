@@ -1,0 +1,32 @@
+---
+title: "Portfolio kickoff: the plan"
+description: "Four causal inference projects in ten weeks — what, why, and in what order."
+date: 2026-07-20
+categories: [meta]
+---
+
+This site will hold the write-ups for four causal data science projects,
+built between July and September 2026:
+
+1. **An end-to-end A/B test** on the Cookie Cats mobile-game experiment —
+   power analysis, SRM checks, frequentist and Bayesian reads, and a
+   deliberate hunt for the ways experiments break.
+2. **A difference-in-differences study** of ChatGPT's effect on Stack
+   Overflow question volume, ending with a Callaway–Sant'Anna estimation.
+3. **An uplift model** on the Hillstrom email dataset — who is actually
+   persuadable, and what targeting them is worth.
+4. **A replication of Card & Krueger (1994)** extended with synthetic
+   control and a parallel-trends sensitivity analysis.
+
+The sequencing is deliberate: rising sophistication, and each project's
+methods feed the next.
+
+```{python}
+#| echo: true
+#| code-fold: false
+# Environment smoke test — this chunk runs when the site renders
+import pandas as pd
+import statsmodels.api as sm
+
+print(f"pandas {pd.__version__}, statsmodels {sm.__version__} — ready.")
+```

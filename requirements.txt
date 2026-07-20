@@ -1,0 +1,27 @@
+# Core data stack
+pandas
+numpy
+pyarrow
+
+# Statistics & econometrics
+scipy
+statsmodels
+linearmodels
+
+# Causal ML (Project 3)
+econml
+scikit-learn
+
+# Staggered DiD — Callaway & Sant'Anna (Project 2)
+differences
+
+# Synthetic control (Project 4)
+pysyncon
+
+# Plotting
+matplotlib
+seaborn
+
+# Notebooks
+jupyterlab
+ipykernel
