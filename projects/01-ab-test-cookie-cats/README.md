@@ -6,4 +6,4 @@
 
 **Plan.** Design doc → power analysis → SRM & validity checks → frequentist + Bayesian analysis → failure-mode hunting (peeking simulation, multiple comparisons) → ship / don't-ship memo.
 
-*Status: not started. The identifying assumption, estimate, and decision sections are written when the analysis is done.*
+*Status: in progress (started 2026-09-11). Design pre-registered in [design-doc.md](design-doc.md); the identifying assumption, estimate, and decision sections are written when the analysis is done.*
